@@ -86,6 +86,22 @@ class ViewConfiguratorSnapshot(ModelSQL, ModelView):
     field = fields.Many2One('ir.model.field', 'Field')
     button = fields.Many2One('ir.model.button', 'Button')
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.field:
+            parts.append(self.field.rec_name)
+        if self.view:
+            parts.append(self.view.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('field.rec_name', *clause[1:]),
+            ('view.rec_name', *clause[1:]),
+            ]
+
 
 class ViewConfigurator(sequence_ordered(), DeactivableMixin, ModelSQL, ModelView):
     '''View Configurator'''
@@ -542,3 +558,16 @@ class ViewConfiguratorLine(UnionMixin, ModelSQL, ModelView):
         for model, records in models_to_delete.items():
             Model = pool.get(model)
             Model.delete(records)
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.field:
+            parts.append(self.field.rec_name)
+        if self.type:
+            field = type(self).type
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('field.rec_name', *clause[1:])]
