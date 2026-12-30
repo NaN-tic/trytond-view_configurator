@@ -189,7 +189,7 @@ msgstr "Configurador de vistas"
 
 msgctxt "model:view.configurator.line,name:"
 msgid "View Configurator Line"
-msgstr "Lína del configurador de vistas"
+msgstr "Línea del configurador de vistas"
 
 msgctxt "model:view.configurator.line.button,name:"
 msgid "View Configurator Line Button"
@@ -197,7 +197,7 @@ msgstr "Línea botón del configurador de vistas"
 
 msgctxt "model:view.configurator.line.field,name:"
 msgid "View Configurator Line Field"
-msgstr "Lína campo del configurador de vistas"
+msgstr "Campo de la línea del configurador de vistas"
 
 msgctxt "model:view.configurator.snapshot,name:"
 msgid "View configurator Snapshot"
@@ -242,3 +242,27 @@ msgstr "Mostrar"
 msgctxt "selection:view.configurator.line.field,type:"
 msgid "Field"
 msgstr "Campo"
+
+msgctxt "field:view.configurator.line,sequence:"
+msgid "Sequence"
+msgstr "Secuencia"
+
+msgctxt "model:view.configurator,string:"
+msgid "View Configurator"
+msgstr "Configurador de vistas"
+
+msgctxt "model:view.configurator.line,string:"
+msgid "View Configurator Line"
+msgstr "Línea del configurador de vistas"
+
+msgctxt "model:view.configurator.line.button,string:"
+msgid "View Configurator Line Button"
+msgstr "Botón de la línea del configurador de vistas"
+
+msgctxt "model:view.configurator.line.field,string:"
+msgid "View Configurator Line Field"
+msgstr "Campo de la línea del configurador de vistas"
+
+msgctxt "model:view.configurator.snapshot,string:"
+msgid "View Configurator Snapshot"
+msgstr "Instantánea del configurador de vistas"

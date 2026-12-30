@@ -242,3 +242,27 @@ msgstr "Mostrar"
 msgctxt "selection:view.configurator.line.field,type:"
 msgid "Field"
 msgstr "Camp"
+
+msgctxt "field:view.configurator.line,sequence:"
+msgid "Sequence"
+msgstr "Seqüència"
+
+msgctxt "model:view.configurator,string:"
+msgid "View Configurator"
+msgstr "Configurador de vistes"
+
+msgctxt "model:view.configurator.line,string:"
+msgid "View Configurator Line"
+msgstr "Línia del configurador de vistes"
+
+msgctxt "model:view.configurator.line.button,string:"
+msgid "View Configurator Line Button"
+msgstr "Botó de la línia del configurador de vistes"
+
+msgctxt "model:view.configurator.line.field,string:"
+msgid "View Configurator Line Field"
+msgstr "Camp de la línia del configurador de vistes"
+
+msgctxt "model:view.configurator.snapshot,string:"
+msgid "View Configurator Snapshot"
+msgstr "Instantània del configurador de vistes"
